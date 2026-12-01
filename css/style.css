@@ -589,6 +589,11 @@ ul { list-style: none; }
   line-height: 1.8;
 }
 
+/* On light (ivory) sections, override to dark text */
+.portfolio-section:not(.section-dark) .section-intro-text {
+  color: var(--color-text-muted);
+}
+
 .section-closing {
   max-width: 700px;
   margin: 32px auto 0;
